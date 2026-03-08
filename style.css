@@ -1,0 +1,38 @@
+body{
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+    font-family: Arial, sans-serif;
+}
+
+/* ID Card */
+.id-card{
+    width: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+/* Image container fixed size prevents resizing */
+.image-container{
+    width: 100%;
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8f9fa;
+}
+
+/* Profile image */
+.profile-img{
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid #333;
+    transition: opacity 0.4s ease;
+}
+
+/* Body info */
+.id-body{
+    padding: 15px;
+    font-size: 15px;
+}
